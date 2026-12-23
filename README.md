@@ -1,1 +1,0 @@
-# Barname_riz
